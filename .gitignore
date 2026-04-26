@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local virtualenv
+venv/
+.venv/
+
+# Local vector DB / artifacts
+chroma/
+converted_md/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Data files I used
+docs/build/
+docs/src/
